@@ -1,0 +1,263 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Privacy Policy — أتوبيس مصر | Bus Egypt</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=Cairo:wght@300;400;700&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#0f1724; /* deep navy */
+      --card:#0b1220;
+      --glass: rgba(255,255,255,0.04);
+      --accent1: #00d4ff; /* cyan */
+      --accent2: #7c5cff; /* violet */
+      --muted: #9aa4b2;
+      --white: #ffffff;
+      --success:#2dd4bf;
+      --danger:#fb7185;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0;
+      font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+      background: linear-gradient(180deg,var(--bg) 0%, #071025 60%);
+      color:var(--white);
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+      line-height:1.5;
+      padding:40px 20px;
+    }
+    .container{
+      max-width:1000px;
+      margin:0 auto;
+      display:grid;
+      grid-template-columns: 1fr 360px;
+      gap:24px;
+      align-items:start;
+    }
+    header{
+      grid-column:1/-1;
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      gap:16px;
+      margin-bottom:6px;\    }
+    .brand{display:flex;gap:14px;align-items:center}
+    .logo{
+      width:64px;height:64px;border-radius:14px;background:linear-gradient(135deg,var(--accent1),var(--accent2));display:grid;place-items:center;box-shadow:0 10px 30px rgba(124,92,255,0.18);
+    }
+    .logo svg{width:40px;height:40px}
+    .title{font-weight:700;font-size:20px}
+    .subtitle{color:var(--muted);font-size:13px;margin-top:2px}
+
+    .card{
+      background: linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
+      padding:22px;border-radius:14px;box-shadow:0 6px 30px rgba(2,6,23,0.6);border:1px solid rgba(255,255,255,0.03);
+    }
+
+    nav .lang-switch{display:flex;gap:8px}
+    .btn{
+      background:transparent;color:var(--white);border:1px solid rgba(255,255,255,0.06);padding:8px 12px;border-radius:10px;cursor:pointer;font-weight:600;font-size:14px
+    }
+    .btn.active{background:linear-gradient(90deg,var(--accent1),var(--accent2));border:none;color:#031025}
+
+    main{min-height:60vh}
+    .policy-header{display:flex;gap:18px;align-items:center}
+    .policy-header h1{margin:0;font-size:20px}
+    .policy-meta{color:var(--muted);font-size:13px}
+
+    /* layout */
+    .content{display:flex;flex-direction:column;gap:14px}
+    .section{padding:16px;border-radius:12px;background:linear-gradient(180deg, rgba(255,255,255,0.01), rgba(255,255,255,0.005));border:1px solid rgba(255,255,255,0.02)}
+    .section h3{margin:0 0 8px 0}
+    .muted{color:var(--muted);font-size:14px}
+
+    /* sidebar */
+    .sidebar{position:sticky;top:28px}
+    .card.small{padding:14px}
+    .stat{display:flex;gap:12px;align-items:center}
+    .stat svg{width:42px;height:42px}
+    .pill{display:inline-block;padding:6px 10px;border-radius:999px;background:rgba(255,255,255,0.03);font-weight:600;color:var(--muted);font-size:13px}
+
+    /* Arabic styles */
+    .arabic{font-family: Cairo, Inter, sans-serif}
+    [dir="rtl"]{direction:rtl;text-align:right}
+
+    footer{grid-column:1/-1;margin-top:8px;color:var(--muted);font-size:13px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+
+    /* responsive */
+    @media (max-width:980px){
+      .container{grid-template-columns:1fr;}
+      .sidebar{position:relative;order:2}
+    }
+
+    /* tiny TOC */
+    .toc{display:flex;flex-direction:column;gap:8px}
+    .toc a{color:var(--muted);text-decoration:none;font-size:14px}
+    .toc a:hover{color:var(--white)}
+
+    /* nice code / badge */
+    .badge{display:inline-block;padding:6px 10px;border-radius:10px;background:linear-gradient(90deg,var(--accent2),var(--accent1));color:#031025;font-weight:700;font-size:13px}
+
+    /* subtle dividers */
+    .divider{height:1px;background:linear-gradient(90deg,transparent,rgba(255,255,255,0.03),transparent);margin:8px 0;border-radius:2px}
+
+  </style>
+</head>
+<body>
+  <div class="container">
+
+    <header>
+      <div class="brand">
+        <div class="logo" aria-hidden>
+          <!-- bus + map pin icon -->
+          <svg viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="2" y="5" width="20" height="12" rx="2"/>
+            <path d="M7 5v-2h10v2" />
+            <circle cx="8.5" cy="17" r="1" fill="white" />
+            <circle cx="15.5" cy="17" r="1" fill="white" />
+            <path d="M18 9h.01" />
+          </svg>
+        </div>
+        <div>
+          <div class="title">أتوبيس مصر — Bus Egypt</div>
+          <div class="subtitle">دليل خطوط الأتوبيسات في القاهرة - الجيزة - الإسكندرية</div>
+        </div>
+      </div>
+
+      <nav>
+        <div class="lang-switch">
+          <button id="btn-en" class="btn active" aria-pressed="true">English</button>
+          <button id="btn-ar" class="btn" aria-pressed="false">العربية</button>
+        </div>
+      </nav>
+    </header>
+
+    <main class="card">
+      <div class="policy-header">
+        <div>
+          <h1 id="policy-title">Privacy Policy — Bus Egypt</h1>
+          <div class="policy-meta">Last updated: <strong id="last-updated">September 22, 2025</strong></div>
+        </div>
+        <div style="margin-left:auto">
+          <span class="badge">No Personal Data Collected</span>
+        </div>
+      </div>
+
+      <div class="divider"></div>
+
+      <div class="content">
+
+        <!-- English content -->
+        <section id="en" class="section" lang="en">
+          <h3>Privacy Policy for <span style="font-weight:800">Bus Egypt</span></h3>
+          <p class="muted">This Privacy Policy explains how the Bus Egypt mobile application (the "App") handles user information. The App provides bus route information for Cairo, Giza, and Alexandria and private-trip buses, including metro stations served.</p>
+
+          <h4>Information Collection and Use</h4>
+          <p class="muted">The App <strong>does not collect</strong> any personal information such as names, email addresses, phone numbers, or precise location data. The App does not store personal user data on our servers.</p>
+
+          <h4>Advertisements</h4>
+          <p class="muted">The App relies solely on advertisements (ad networks) as its revenue source. Third-party ad networks (for example, Google AdMob) may use cookies or anonymous identifiers for ad personalization. These identifiers are not associated with personally identifiable information collected by the App.</p>
+
+          <h4>Security</h4>
+          <p class="muted">Because the App does not collect personal data, there is no personal data stored on servers, reducing privacy risks. Nevertheless, standard security best-practices are followed to protect any technical telemetry or crash reports.</p>
+
+          <h4>Changes to this Policy</h4>
+          <p class="muted">We may update this Privacy Policy occasionally. If there are significant changes, users will be informed within the App and by updating the "Last updated" date above.</p>
+
+          <h4>Contact</h4>
+          <p class="muted">For questions about this Privacy Policy, please contact: <br><strong>your-email@example.com</strong></p>
+        </section>
+
+        <!-- Arabic content -->
+        <section id="ar" class="section arabic" lang="ar" dir="rtl" style="display:none;">
+          <h3>سياسة الخصوصية لتطبيق <span style="font-weight:800">أتوبيس مصر</span></h3>
+          <p class="muted">توضح هذه السياسة كيفية تعامل تطبيق آتوبيس مصر مع المعلومات. يوفّر التطبيق معلومات خطوط الأتوبيسات في محافظات القاهرة، الجيزة، والإسكندرية بالإضافة إلى أتوبيسات الرحلات الخاصة ومحطات المترو التي تمر بها.</p>
+
+          <h4>جمع المعلومات واستخدامها</h4>
+          <p class="muted">التطبيق <strong>لا يقوم بجمع</strong> أي بيانات شخصية مثل الأسماء أو عناوين البريد الإلكتروني أو أرقام الهواتف أو بيانات الموقع الدقيقة. لا يتم تخزين أي بيانات شخصية على خوادمنا.</p>
+
+          <h4>الإعلانات</h4>
+          <p class="muted">يعتمد التطبيق بالكامل على الإعلانات كمصدر دخل. قد تقوم شبكات الإعلانات الخارجية (مثل Google AdMob) باستخدام ملفات تعريف الارتباط أو معرّفات مجهولة لتخصيص الإعلانات. هذه المعرّفات لا تتضمن معلومات شخصية يمكن من خلالها تحديد هوية المستخدم.</p>
+
+          <h4>الأمان</h4>
+          <p class="muted">بما أن التطبيق لا يجمع بيانات شخصية، فلا توجد بيانات شخصية مخزنة على الخوادم، مما يقلل من مخاطر الخصوصية. مع ذلك، نتبع ممارسات أمنية قياسية لحماية أي تقارير فنية أو أعطال.</p>
+
+          <h4>تحديثات السياسة</h4>
+          <p class="muted">قد يتم تحديث سياسة الخصوصية من وقت لآخر. في حال حدوث تغييرات جوهرية، سيتم إعلام المستخدمين داخل التطبيق وسيتم تعديل تاريخ "آخر تحديث" أعلاه.</p>
+
+          <h4>تواصل معنا</h4>
+          <p class="muted">للاستفسارات حول سياسة الخصوصية، يرجى التواصل عبر البريد الإلكتروني: <br><strong>safwatsoft07@gmail.com</strong></p>
+        </section>
+
+      </div>
+
+
+    </main>
+
+    <aside class="sidebar">
+
+
+     
+
+     
+
+      <div style="height:12px"></div>
+
+      <div class="card small">
+        <div style="display:flex;gap:10px;align-items:center">
+          <svg viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" style="width:34px;height:34px;border-radius:8px;background:linear-gradient(90deg,var(--accent1),var(--accent2));padding:6px;">
+            <path d="M12 2v6" />
+            <path d="M5 11h14" />
+            <path d="M4 20h16" />
+          </svg>
+          <div>
+            <div style="font-weight:800">Contact</div>
+            <div class="muted">safwatsoft07@gmail.com</div>
+          </div>
+        </div>
+      </div>
+
+    </aside>
+
+    <footer>
+      <div>© <strong>Bus Egypt</strong> — All rights reserved</div>
+      <div class="muted">Designed for mobile apps • Ads only • No personal data collected</div>
+    </footer>
+
+  </div>
+
+  <script>
+    const btnEn = document.getElementById('btn-en');
+    const btnAr = document.getElementById('btn-ar');
+    const en = document.getElementById('en');
+    const ar = document.getElementById('ar');
+    const title = document.getElementById('policy-title');
+
+    function setLang(lang){
+      if(lang==='ar'){
+        btnAr.classList.add('active');btnAr.setAttribute('aria-pressed','true');
+        btnEn.classList.remove('active');btnEn.setAttribute('aria-pressed','false');
+        en.style.display='none';
+        ar.style.display='block';
+        title.innerText = 'سياسة الخصوصية — أتوبيس مصر';
+      }else{
+        btnEn.classList.add('active');btnEn.setAttribute('aria-pressed','true');
+        btnAr.classList.remove('active');btnAr.setAttribute('aria-pressed','false');
+        en.style.display='block';
+        ar.style.display='none';
+        title.innerText = 'Privacy Policy — Bus Egypt';
+      }
+    }
+
+    btnEn.addEventListener('click', ()=> setLang('en'));
+    btnAr.addEventListener('click', ()=> setLang('ar'));
+
+    // set default based on language preference
+    const userLang = (navigator.language || 'en').startsWith('ar') ? 'ar' : 'en';
+    setLang(userLang);
+  </script>
+</body>
+</html>
